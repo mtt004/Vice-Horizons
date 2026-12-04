@@ -1,0 +1,32 @@
+[
+  {
+    "id": "west",
+    "position": [
+      -1510,
+      0.03,
+      320
+    ],
+    "headingDegrees": 270,
+    "widthM": 12
+  },
+  {
+    "id": "east",
+    "position": [
+      1510,
+      0.03,
+      315
+    ],
+    "headingDegrees": 90,
+    "widthM": 12
+  },
+  {
+    "id": "south",
+    "position": [
+      -180,
+      0.03,
+      650
+    ],
+    "headingDegrees": 220,
+    "widthM": 14
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "id": "A1",
+    "type": "contact",
+    "spawn": [
+      -182.4,
+      0,
+      -138
+    ],
+    "headingDegrees": 180,
+    "forward": [
+      0,
+      0,
+      1
+    ],
+    "maxAircraft": {
+      "lengthM": 44,
+      "wingspanM": 36,
+      "heightM": 13
+    },
+    "clearanceEnvelopeXZ": [
+      -206.4,
+      -163,
+      -158.4,
+      -113
+    ],
+    "wingtipClearanceM": 6,
+    "noseTailClearanceM": 3,
+    "taxiNode": "STAND_A1",
+    "jetBridge": "A1",
+    "nominalDoorHeightM": 3.25,
+    "nominalDoorOffsetFromAircraftOrigin": [
+      2.4,
+      3.25,
+      22
+    ]
+  },
+  {
+    "id": "A2",
+    "type": "contact",
+    "spawn": [
+      -92.4,
+      0,
+      -138
+    ],
+    "headingDegrees": 180,
+    "forward": [
+      0,
+      0,
+      1
+    ],
+    "maxAircraft": {
+      "lengthM": 44,
+      "wingspanM": 36,
+      "heightM": 13
+    },
+    "clearanceEnvelopeXZ": [
+      -116.4,
+      -163,
+      -68.4,
+      -113
+    ],
+    "wingtipClearanceM": 6,
+    "noseTailClearanceM": 3,
+    "taxiNode": "STAND_A2",
+    "jetBridge": "A2",
+    "nominalDoorHeightM": 3.25,
+    "nominalDoorOffsetFromAircraftOrigin": [
+      2.4,
+      3.25,
+      22
+    ]
+  },
+  {
+    "id": "A3",
+    "type": "contact",
+    "spawn": [
+      -2.4,
+      0,
+      -138
+    ],
+    "headingDegrees": 180,
+    "forward": [
+      0,
+      0,
+      1
+    ],
+    "maxAircraft": {
+      "lengthM": 44,
+      "wingspanM": 36,
+      "heightM": 13
+    },
+    "clearanceEnvelopeXZ": [
+      -26.4,
+      -163,
+      21.6,
+      -113
+    ],
+    "wingtipClearanceM": 6,
+    "noseTailClearanceM": 3,
+    "taxiNode": "STAND_A3",
+    "jetBridge": "A3",
+    "nominalDoorHeightM": 3.25,
+    "nominalDoorOffsetFromAircraftOrigin": [
+      2.4,
+      3.25,
+      22
+    ]
+  },
+  {
+    "id": "A4",
+    "type": "contact",
+    "spawn": [
+      87.6,
+      0,
+      -138
+    ],
+    "headingDegrees": 180,
+    "forward": [
+      0,
+      0,
+      1
+    ],
+    "maxAircraft": {
+      "lengthM": 44,
+      "wingspanM": 36,
+      "heightM": 13
+    },
+    "clearanceEnvelopeXZ": [
+      63.599999999999994,
+      -163,
+      111.6,
+      -113
+    ],
+    "wingtipClearanceM": 6,
+    "noseTailClearanceM": 3,
+    "taxiNode": "STAND_A4",
+    "jetBridge": "A4",
+    "nominalDoorHeightM": 3.25,
+    "nominalDoorOffsetFromAircraftOrigin": [
+      2.4,
+      3.25,
+      22
+    ]
+  },
+  {
+    "id": "A5",
+    "type": "contact",
+    "spawn": [
+      177.6,
+      0,
+      -138
+    ],
+    "headingDegrees": 180,
+    "forward": [
+      0,
+      0,
+      1
+    ],
+    "maxAircraft": {
+      "lengthM": 44,
+      "wingspanM": 36,
+      "heightM": 13
+    },
+    "clearanceEnvelopeXZ": [
+      153.6,
+      -163,
+      201.6,
+      -113
+    ],
+    "wingtipClearanceM": 6,
+    "noseTailClearanceM": 3,
+    "taxiNode": "STAND_A5",
+    "jetBridge": "A5",
+    "nominalDoorHeightM": 3.25,
+    "nominalDoorOffsetFromAircraftOrigin": [
+      2.4,
+      3.25,
+      22
+    ]
+  },
+  {
+    "id": "R1",
+    "type": "remote",
+    "spawn": [
+      -285,
+      0,
+      -145
+    ],
+    "headingDegrees": 180,
+    "forward": [
+      0,
+      0,
+      1
+    ],
+    "maxAircraft": {
+      "lengthM": 36,
+      "wingspanM": 32,
+      "heightM": 12
+    },
+    "clearanceEnvelopeXZ": [
+      -308,
+      -169,
+      -262,
+      -121
+    ],
+    "wingtipClearanceM": 7,
+    "noseTailClearanceM": 6,
+    "taxiNode": "STAND_R1",
+    "jetBridge": null
+  },
+  {
+    "id": "R2",
+    "type": "remote",
+    "spawn": [
+      285,
+      0,
+      -145
+    ],
+    "headingDegrees": 180,
+    "forward": [
+      0,
+      0,
+      1
+    ],
+    "maxAircraft": {
+      "lengthM": 36,
+      "wingspanM": 32,
+      "heightM": 12
+    },
+    "clearanceEnvelopeXZ": [
+      262,
+      -169,
+      308,
+      -121
+    ],
+    "wingtipClearanceM": 7,
+    "noseTailClearanceM": 6,
+    "taxiNode": "STAND_R2",
+    "jetBridge": null
+  }
+]

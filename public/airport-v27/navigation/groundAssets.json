@@ -1,0 +1,989 @@
+{
+  "file": "Porto_Ventura_International_V6_ground_assets.glb",
+  "assetNames": [
+    "car",
+    "bus",
+    "tug",
+    "fuel_truck",
+    "fire_engine",
+    "cargo_truck",
+    "baggage_cart",
+    "boarding_stairs",
+    "ground_power",
+    "maintenance_lift",
+    "entry_panel",
+    "hangar_panel",
+    "suitcase",
+    "parking_arm",
+    "escalator_step",
+    "lift_platform",
+    "lift_gate",
+    "belt_cleat",
+    "flight_board",
+    "transfer_cart",
+    "loader_chassis",
+    "loader_section",
+    "cargo_test_rack",
+    "gate_red",
+    "gate_amber",
+    "gate_green",
+    "bag_tag",
+    "luggage_trolley_V9",
+    "waste_bin_V9",
+    "vending_V9",
+    "person9_holiday_body",
+    "person9_holiday_leg",
+    "person9_holiday_arm",
+    "person9_business_body",
+    "person9_business_leg",
+    "person9_business_arm",
+    "person9_pilot_body",
+    "person9_pilot_leg",
+    "person9_pilot_arm",
+    "person9_crew_body",
+    "person9_crew_leg",
+    "person9_crew_arm",
+    "person9_security_body",
+    "person9_security_leg",
+    "person9_security_arm",
+    "person9_handler_body",
+    "person9_handler_leg",
+    "person9_handler_arm",
+    "person9_cleaner_body",
+    "person9_cleaner_leg",
+    "person9_cleaner_arm",
+    "person9_engineer_body",
+    "person9_engineer_leg",
+    "person9_engineer_arm",
+    "plane_a320_skin",
+    "plane_a320_glass",
+    "plane_a320_paxdoor",
+    "plane_a320_cargodoor",
+    "plane_a320_wing",
+    "plane_a320_tail",
+    "plane_a320_engines",
+    "plane_a320_interior",
+    "plane_a320_cargoShell",
+    "plane_a320_details",
+    "plane_a320_slatL",
+    "plane_a320_flapL",
+    "plane_a320_aileronL",
+    "plane_a320_spoilerL",
+    "plane_a320_elevatorL",
+    "plane_a320_slatR",
+    "plane_a320_flapR",
+    "plane_a320_aileronR",
+    "plane_a320_spoilerR",
+    "plane_a320_elevatorR",
+    "plane_a320_rudder",
+    "plane_a320_fanL",
+    "plane_a320_fanR",
+    "plane_a320_nosegear",
+    "plane_a320_maingearL",
+    "plane_a320_geardoorL",
+    "plane_a320_maingearR",
+    "plane_a320_geardoorR",
+    "plane_b777_skin",
+    "plane_b777_glass",
+    "plane_b777_paxdoor",
+    "plane_b777_cargodoor",
+    "plane_b777_wing",
+    "plane_b777_tail",
+    "plane_b777_engines",
+    "plane_b777_interior",
+    "plane_b777_cargoShell",
+    "plane_b777_details",
+    "plane_b777_slatL",
+    "plane_b777_flapL",
+    "plane_b777_aileronL",
+    "plane_b777_spoilerL",
+    "plane_b777_elevatorL",
+    "plane_b777_slatR",
+    "plane_b777_flapR",
+    "plane_b777_aileronR",
+    "plane_b777_spoilerR",
+    "plane_b777_elevatorR",
+    "plane_b777_rudder",
+    "plane_b777_fanL",
+    "plane_b777_fanR",
+    "plane_b777_nosegear",
+    "plane_b777_maingearL",
+    "plane_b777_geardoorL",
+    "plane_b777_maingearR",
+    "plane_b777_geardoorR",
+    "plane_a339_skin",
+    "plane_a339_glass",
+    "plane_a339_paxdoor",
+    "plane_a339_cargodoor",
+    "plane_a339_wing",
+    "plane_a339_tail",
+    "plane_a339_engines",
+    "plane_a339_interior",
+    "plane_a339_cargoShell",
+    "plane_a339_details",
+    "plane_a339_slatL",
+    "plane_a339_flapL",
+    "plane_a339_aileronL",
+    "plane_a339_spoilerL",
+    "plane_a339_elevatorL",
+    "plane_a339_slatR",
+    "plane_a339_flapR",
+    "plane_a339_aileronR",
+    "plane_a339_spoilerR",
+    "plane_a339_elevatorR",
+    "plane_a339_rudder",
+    "plane_a339_fanL",
+    "plane_a339_fanR",
+    "plane_a339_nosegear",
+    "plane_a339_maingearL",
+    "plane_a339_geardoorL",
+    "plane_a339_maingearR",
+    "plane_a339_geardoorR"
+  ],
+  "instances": [
+    {
+      "asset": "car",
+      "position": [
+        -230,
+        0,
+        188
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "car",
+      "position": [
+        -210,
+        0,
+        188
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "car",
+      "position": [
+        -190,
+        0,
+        188
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "car",
+      "position": [
+        -170,
+        0,
+        188
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "car",
+      "position": [
+        -150,
+        0,
+        188
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "car",
+      "position": [
+        -130,
+        0,
+        188
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "car",
+      "position": [
+        -110,
+        0,
+        188
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "car",
+      "position": [
+        -90,
+        0,
+        188
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "car",
+      "position": [
+        -70,
+        0,
+        188
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "car",
+      "position": [
+        -50,
+        0,
+        188
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "car",
+      "position": [
+        -30,
+        0,
+        188
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "car",
+      "position": [
+        -10,
+        0,
+        188
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "car",
+      "position": [
+        10,
+        0,
+        188
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "car",
+      "position": [
+        30,
+        0,
+        188
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "car",
+      "position": [
+        50,
+        0,
+        188
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "car",
+      "position": [
+        70,
+        0,
+        188
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "car",
+      "position": [
+        90,
+        0,
+        188
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "car",
+      "position": [
+        110,
+        0,
+        188
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "car",
+      "position": [
+        130,
+        0,
+        188
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "car",
+      "position": [
+        150,
+        0,
+        188
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "car",
+      "position": [
+        170,
+        0,
+        188
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "car",
+      "position": [
+        190,
+        0,
+        188
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "car",
+      "position": [
+        210,
+        0,
+        188
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "car",
+      "position": [
+        230,
+        0,
+        188
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "car",
+      "position": [
+        -125,
+        0,
+        100
+      ],
+      "yaw": 1.5707963267948966,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "car",
+      "position": [
+        -112,
+        0,
+        100
+      ],
+      "yaw": 1.5707963267948966,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "car",
+      "position": [
+        -99,
+        0,
+        100
+      ],
+      "yaw": 1.5707963267948966,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "car",
+      "position": [
+        -86,
+        0,
+        100
+      ],
+      "yaw": 1.5707963267948966,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "bus",
+      "position": [
+        118,
+        0,
+        101
+      ],
+      "yaw": 1.5707963267948966,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "bus",
+      "position": [
+        145,
+        0,
+        101
+      ],
+      "yaw": 1.5707963267948966,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "bus",
+      "position": [
+        172,
+        0,
+        101
+      ],
+      "yaw": 1.5707963267948966,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "fire_engine",
+      "position": [
+        380,
+        0,
+        43
+      ],
+      "yaw": 3.141592653589793,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "fire_engine",
+      "position": [
+        392,
+        0,
+        43
+      ],
+      "yaw": 3.141592653589793,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "fire_engine",
+      "position": [
+        404,
+        0,
+        43
+      ],
+      "yaw": 3.141592653589793,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "tug",
+      "position": [
+        -300,
+        0,
+        -62
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "baggage_cart",
+      "position": [
+        -300,
+        0,
+        -68
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "ground_power",
+      "position": [
+        -295,
+        0,
+        -65
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "tug",
+      "position": [
+        -225,
+        0,
+        -62
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "baggage_cart",
+      "position": [
+        -225,
+        0,
+        -68
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "ground_power",
+      "position": [
+        -220,
+        0,
+        -65
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "tug",
+      "position": [
+        -75,
+        0,
+        -62
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "baggage_cart",
+      "position": [
+        -75,
+        0,
+        -68
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "ground_power",
+      "position": [
+        -70,
+        0,
+        -65
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "tug",
+      "position": [
+        75,
+        0,
+        -62
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "baggage_cart",
+      "position": [
+        75,
+        0,
+        -68
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "ground_power",
+      "position": [
+        80,
+        0,
+        -65
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "tug",
+      "position": [
+        225,
+        0,
+        -62
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "baggage_cart",
+      "position": [
+        225,
+        0,
+        -68
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "ground_power",
+      "position": [
+        230,
+        0,
+        -65
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "tug",
+      "position": [
+        300,
+        0,
+        -62
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "baggage_cart",
+      "position": [
+        300,
+        0,
+        -68
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "ground_power",
+      "position": [
+        305,
+        0,
+        -65
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "boarding_stairs",
+      "position": [
+        -253,
+        0,
+        -120
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "boarding_stairs",
+      "position": [
+        317,
+        0,
+        -120
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "cargo_truck",
+      "position": [
+        477,
+        0,
+        -32
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "cargo_truck",
+      "position": [
+        510,
+        0,
+        -32
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "cargo_truck",
+      "position": [
+        540,
+        0,
+        -32
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "cargo_truck",
+      "position": [
+        570,
+        0,
+        -32
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "fuel_truck",
+      "position": [
+        415,
+        0,
+        -190
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "maintenance_lift",
+      "position": [
+        -615,
+        0,
+        -84
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "bus",
+      "position": [
+        -1300,
+        0,
+        300
+      ],
+      "yaw": 1.5707963267948966,
+      "route": [
+        [
+          -1300,
+          300
+        ],
+        [
+          -950,
+          260
+        ],
+        [
+          -620,
+          235
+        ],
+        [
+          -370,
+          215
+        ],
+        [
+          -245,
+          150
+        ],
+        [
+          -150,
+          122
+        ],
+        [
+          160,
+          122
+        ],
+        [
+          260,
+          150
+        ],
+        [
+          420,
+          208
+        ],
+        [
+          730,
+          240
+        ],
+        [
+          1250,
+          285
+        ]
+      ],
+      "speed": 8
+    },
+    {
+      "asset": "tug",
+      "position": [
+        -420,
+        0,
+        -195
+      ],
+      "yaw": 0,
+      "route": [
+        [
+          -420,
+          -195
+        ],
+        [
+          -420,
+          -65
+        ],
+        [
+          -390,
+          -65
+        ],
+        [
+          -420,
+          -65
+        ]
+      ],
+      "speed": 3
+    },
+    {
+      "asset": "luggage_trolley_V9",
+      "position": [
+        -7,
+        0.12,
+        93
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "luggage_trolley_V9",
+      "position": [
+        -8,
+        0.12,
+        93
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "luggage_trolley_V9",
+      "position": [
+        8,
+        0.12,
+        94
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "luggage_trolley_V9",
+      "position": [
+        9,
+        0.12,
+        94
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "luggage_trolley_V9",
+      "position": [
+        -96,
+        0.12,
+        57
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "waste_bin_V9",
+      "position": [
+        -12,
+        0.12,
+        73
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "waste_bin_V9",
+      "position": [
+        13,
+        0.12,
+        73
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "vending_V9",
+      "position": [
+        -44,
+        0.12,
+        70
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    },
+    {
+      "asset": "vending_V9",
+      "position": [
+        42,
+        0.12,
+        69
+      ],
+      "yaw": 0,
+      "route": null,
+      "speed": 0
+    }
+  ],
+  "note": "Runtime entities are independent; demonstrator routes are scripted, not autonomous traffic or collision-aware AI."
+}

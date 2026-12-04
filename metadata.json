@@ -1,0 +1,6 @@
+{
+  "name": "Vice Horizons",
+  "description": "Playable 3D open-world Caribbean island driving game built in Three.js, faithfully reconstructing the 20km x 20km Vice Horizons topography, coastal highways, mountain switchbacks, harbour city, and offshore islands.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

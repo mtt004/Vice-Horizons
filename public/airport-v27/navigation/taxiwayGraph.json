@@ -1,0 +1,1033 @@
+{
+  "nodes": [
+    {
+      "id": "T_-1250",
+      "position": [
+        -1250,
+        0.03,
+        -315
+      ],
+      "kind": "taxiway"
+    },
+    {
+      "id": "T_-1215",
+      "position": [
+        -1215,
+        0.03,
+        -315
+      ],
+      "kind": "taxiway"
+    },
+    {
+      "id": "T_-645",
+      "position": [
+        -645,
+        0.03,
+        -315
+      ],
+      "kind": "taxiway"
+    },
+    {
+      "id": "T_-540",
+      "position": [
+        -540,
+        0.03,
+        -315
+      ],
+      "kind": "taxiway"
+    },
+    {
+      "id": "T_-360",
+      "position": [
+        -360,
+        0.03,
+        -315
+      ],
+      "kind": "taxiway"
+    },
+    {
+      "id": "T_-180",
+      "position": [
+        -180,
+        0.03,
+        -315
+      ],
+      "kind": "taxiway"
+    },
+    {
+      "id": "T_0",
+      "position": [
+        0,
+        0.03,
+        -315
+      ],
+      "kind": "taxiway"
+    },
+    {
+      "id": "T_95",
+      "position": [
+        95,
+        0.03,
+        -315
+      ],
+      "kind": "taxiway"
+    },
+    {
+      "id": "T_180",
+      "position": [
+        180,
+        0.03,
+        -315
+      ],
+      "kind": "taxiway"
+    },
+    {
+      "id": "T_360",
+      "position": [
+        360,
+        0.03,
+        -315
+      ],
+      "kind": "taxiway"
+    },
+    {
+      "id": "T_530",
+      "position": [
+        530,
+        0.03,
+        -315
+      ],
+      "kind": "taxiway"
+    },
+    {
+      "id": "T_705",
+      "position": [
+        705,
+        0.03,
+        -315
+      ],
+      "kind": "taxiway"
+    },
+    {
+      "id": "T_1165",
+      "position": [
+        1165,
+        0.03,
+        -315
+      ],
+      "kind": "taxiway"
+    },
+    {
+      "id": "T_1250",
+      "position": [
+        1250,
+        0.03,
+        -315
+      ],
+      "kind": "taxiway"
+    },
+    {
+      "id": "RW_-1250",
+      "position": [
+        -1250,
+        0.03,
+        -470
+      ],
+      "kind": "runway"
+    },
+    {
+      "id": "RW_-1190",
+      "position": [
+        -1190,
+        0.03,
+        -470
+      ],
+      "kind": "runway"
+    },
+    {
+      "id": "RW_-620",
+      "position": [
+        -620,
+        0.03,
+        -470
+      ],
+      "kind": "runway"
+    },
+    {
+      "id": "RW_120",
+      "position": [
+        120,
+        0.03,
+        -470
+      ],
+      "kind": "runway"
+    },
+    {
+      "id": "RW_730",
+      "position": [
+        730,
+        0.03,
+        -470
+      ],
+      "kind": "runway"
+    },
+    {
+      "id": "RW_1190",
+      "position": [
+        1190,
+        0.03,
+        -470
+      ],
+      "kind": "runway"
+    },
+    {
+      "id": "RW_1250",
+      "position": [
+        1250,
+        0.03,
+        -470
+      ],
+      "kind": "runway"
+    },
+    {
+      "id": "LINK_-1190",
+      "position": [
+        -1190,
+        0.03,
+        -340
+      ],
+      "kind": "taxiway"
+    },
+    {
+      "id": "LINK_-620",
+      "position": [
+        -620,
+        0.03,
+        -340
+      ],
+      "kind": "taxiway"
+    },
+    {
+      "id": "LINK_120",
+      "position": [
+        120,
+        0.03,
+        -340
+      ],
+      "kind": "taxiway"
+    },
+    {
+      "id": "LINK_730",
+      "position": [
+        730,
+        0.03,
+        -340
+      ],
+      "kind": "taxiway"
+    },
+    {
+      "id": "LINK_1190",
+      "position": [
+        1190,
+        0.03,
+        -340
+      ],
+      "kind": "taxiway"
+    },
+    {
+      "id": "AP_-360",
+      "position": [
+        -360,
+        0.03,
+        -246
+      ],
+      "kind": "apron"
+    },
+    {
+      "id": "AP_-285",
+      "position": [
+        -285,
+        0.03,
+        -246
+      ],
+      "kind": "apron"
+    },
+    {
+      "id": "AP_-182.4",
+      "position": [
+        -182.4,
+        0.03,
+        -246
+      ],
+      "kind": "apron"
+    },
+    {
+      "id": "AP_-180",
+      "position": [
+        -180,
+        0.03,
+        -246
+      ],
+      "kind": "apron"
+    },
+    {
+      "id": "AP_-92.4",
+      "position": [
+        -92.4,
+        0.03,
+        -246
+      ],
+      "kind": "apron"
+    },
+    {
+      "id": "AP_-90",
+      "position": [
+        -90,
+        0.03,
+        -246
+      ],
+      "kind": "apron"
+    },
+    {
+      "id": "AP_-2.4",
+      "position": [
+        -2.4,
+        0.03,
+        -246
+      ],
+      "kind": "apron"
+    },
+    {
+      "id": "AP_0",
+      "position": [
+        0,
+        0.03,
+        -246
+      ],
+      "kind": "apron"
+    },
+    {
+      "id": "AP_87.6",
+      "position": [
+        87.6,
+        0.03,
+        -246
+      ],
+      "kind": "apron"
+    },
+    {
+      "id": "AP_90",
+      "position": [
+        90,
+        0.03,
+        -246
+      ],
+      "kind": "apron"
+    },
+    {
+      "id": "AP_177.6",
+      "position": [
+        177.6,
+        0.03,
+        -246
+      ],
+      "kind": "apron"
+    },
+    {
+      "id": "AP_180",
+      "position": [
+        180,
+        0.03,
+        -246
+      ],
+      "kind": "apron"
+    },
+    {
+      "id": "AP_285",
+      "position": [
+        285,
+        0.03,
+        -246
+      ],
+      "kind": "apron"
+    },
+    {
+      "id": "AP_360",
+      "position": [
+        360,
+        0.03,
+        -246
+      ],
+      "kind": "apron"
+    },
+    {
+      "id": "STAND_A1",
+      "position": [
+        -182.4,
+        0.03,
+        -138
+      ],
+      "kind": "stand"
+    },
+    {
+      "id": "STAND_A2",
+      "position": [
+        -92.4,
+        0.03,
+        -138
+      ],
+      "kind": "stand"
+    },
+    {
+      "id": "STAND_A3",
+      "position": [
+        -2.4,
+        0.03,
+        -138
+      ],
+      "kind": "stand"
+    },
+    {
+      "id": "STAND_A4",
+      "position": [
+        87.6,
+        0.03,
+        -138
+      ],
+      "kind": "stand"
+    },
+    {
+      "id": "STAND_A5",
+      "position": [
+        177.6,
+        0.03,
+        -138
+      ],
+      "kind": "stand"
+    },
+    {
+      "id": "STAND_R1",
+      "position": [
+        -285,
+        0.03,
+        -145
+      ],
+      "kind": "stand"
+    },
+    {
+      "id": "STAND_R2",
+      "position": [
+        285,
+        0.03,
+        -145
+      ],
+      "kind": "stand"
+    },
+    {
+      "id": "SERVICE_-540",
+      "position": [
+        -540,
+        0.03,
+        -187
+      ],
+      "kind": "service_apron"
+    },
+    {
+      "id": "SERVICE_JUNCTION_-580",
+      "position": [
+        -580,
+        0.03,
+        -187
+      ],
+      "kind": "service_apron"
+    },
+    {
+      "id": "HANGAR_ENTRY_-580",
+      "position": [
+        -580,
+        0.03,
+        -137.0
+      ],
+      "kind": "hangar_entry"
+    },
+    {
+      "id": "HANGAR_PARK_-580",
+      "position": [
+        -580,
+        0.03,
+        -103
+      ],
+      "kind": "hangar"
+    },
+    {
+      "id": "SERVICE_JUNCTION_-500",
+      "position": [
+        -500,
+        0.03,
+        -187
+      ],
+      "kind": "service_apron"
+    },
+    {
+      "id": "HANGAR_ENTRY_-500",
+      "position": [
+        -500,
+        0.03,
+        -135.0
+      ],
+      "kind": "hangar_entry"
+    },
+    {
+      "id": "HANGAR_PARK_-500",
+      "position": [
+        -500,
+        0.03,
+        -105
+      ],
+      "kind": "hangar"
+    },
+    {
+      "id": "SERVICE_530",
+      "position": [
+        530,
+        0.03,
+        -187
+      ],
+      "kind": "service_apron"
+    },
+    {
+      "id": "SERVICE_JUNCTION_488",
+      "position": [
+        488,
+        0.03,
+        -187
+      ],
+      "kind": "service_apron"
+    },
+    {
+      "id": "HANGAR_ENTRY_488",
+      "position": [
+        488,
+        0.03,
+        -133.0
+      ],
+      "kind": "hangar_entry"
+    },
+    {
+      "id": "HANGAR_PARK_488",
+      "position": [
+        488,
+        0.03,
+        -102
+      ],
+      "kind": "hangar"
+    },
+    {
+      "id": "SERVICE_JUNCTION_570",
+      "position": [
+        570,
+        0.03,
+        -187
+      ],
+      "kind": "service_apron"
+    },
+    {
+      "id": "HANGAR_ENTRY_570",
+      "position": [
+        570,
+        0.03,
+        -137.0
+      ],
+      "kind": "hangar_entry"
+    },
+    {
+      "id": "HANGAR_PARK_570",
+      "position": [
+        570,
+        0.03,
+        -104
+      ],
+      "kind": "hangar"
+    }
+  ],
+  "edges": [
+    {
+      "from": "T_-1250",
+      "to": "T_-1215",
+      "widthM": 27,
+      "kind": "taxiway",
+      "lengthM": 35.0
+    },
+    {
+      "from": "T_-1215",
+      "to": "T_-645",
+      "widthM": 27,
+      "kind": "taxiway",
+      "lengthM": 570.0
+    },
+    {
+      "from": "T_-645",
+      "to": "T_-540",
+      "widthM": 27,
+      "kind": "taxiway",
+      "lengthM": 105.0
+    },
+    {
+      "from": "T_-540",
+      "to": "T_-360",
+      "widthM": 27,
+      "kind": "taxiway",
+      "lengthM": 180.0
+    },
+    {
+      "from": "T_-360",
+      "to": "T_-180",
+      "widthM": 27,
+      "kind": "taxiway",
+      "lengthM": 180.0
+    },
+    {
+      "from": "T_-180",
+      "to": "T_0",
+      "widthM": 27,
+      "kind": "taxiway",
+      "lengthM": 180.0
+    },
+    {
+      "from": "T_0",
+      "to": "T_95",
+      "widthM": 27,
+      "kind": "taxiway",
+      "lengthM": 95.0
+    },
+    {
+      "from": "T_95",
+      "to": "T_180",
+      "widthM": 27,
+      "kind": "taxiway",
+      "lengthM": 85.0
+    },
+    {
+      "from": "T_180",
+      "to": "T_360",
+      "widthM": 27,
+      "kind": "taxiway",
+      "lengthM": 180.0
+    },
+    {
+      "from": "T_360",
+      "to": "T_530",
+      "widthM": 27,
+      "kind": "taxiway",
+      "lengthM": 170.0
+    },
+    {
+      "from": "T_530",
+      "to": "T_705",
+      "widthM": 27,
+      "kind": "taxiway",
+      "lengthM": 175.0
+    },
+    {
+      "from": "T_705",
+      "to": "T_1165",
+      "widthM": 27,
+      "kind": "taxiway",
+      "lengthM": 460.0
+    },
+    {
+      "from": "T_1165",
+      "to": "T_1250",
+      "widthM": 27,
+      "kind": "taxiway",
+      "lengthM": 85.0
+    },
+    {
+      "from": "RW_-1250",
+      "to": "RW_-1190",
+      "widthM": 45,
+      "kind": "runway",
+      "lengthM": 60.0
+    },
+    {
+      "from": "RW_-1190",
+      "to": "RW_-620",
+      "widthM": 45,
+      "kind": "runway",
+      "lengthM": 570.0
+    },
+    {
+      "from": "RW_-620",
+      "to": "RW_120",
+      "widthM": 45,
+      "kind": "runway",
+      "lengthM": 740.0
+    },
+    {
+      "from": "RW_120",
+      "to": "RW_730",
+      "widthM": 45,
+      "kind": "runway",
+      "lengthM": 610.0
+    },
+    {
+      "from": "RW_730",
+      "to": "RW_1190",
+      "widthM": 45,
+      "kind": "runway",
+      "lengthM": 460.0
+    },
+    {
+      "from": "RW_1190",
+      "to": "RW_1250",
+      "widthM": 45,
+      "kind": "runway",
+      "lengthM": 60.0
+    },
+    {
+      "from": "T_-1215",
+      "to": "LINK_-1190",
+      "widthM": 24,
+      "kind": "taxiway",
+      "lengthM": 35.355
+    },
+    {
+      "from": "LINK_-1190",
+      "to": "RW_-1190",
+      "widthM": 24,
+      "kind": "taxiway",
+      "lengthM": 130.0
+    },
+    {
+      "from": "T_-645",
+      "to": "LINK_-620",
+      "widthM": 24,
+      "kind": "taxiway",
+      "lengthM": 35.355
+    },
+    {
+      "from": "LINK_-620",
+      "to": "RW_-620",
+      "widthM": 24,
+      "kind": "taxiway",
+      "lengthM": 130.0
+    },
+    {
+      "from": "T_95",
+      "to": "LINK_120",
+      "widthM": 24,
+      "kind": "taxiway",
+      "lengthM": 35.355
+    },
+    {
+      "from": "LINK_120",
+      "to": "RW_120",
+      "widthM": 24,
+      "kind": "taxiway",
+      "lengthM": 130.0
+    },
+    {
+      "from": "T_705",
+      "to": "LINK_730",
+      "widthM": 24,
+      "kind": "taxiway",
+      "lengthM": 35.355
+    },
+    {
+      "from": "LINK_730",
+      "to": "RW_730",
+      "widthM": 24,
+      "kind": "taxiway",
+      "lengthM": 130.0
+    },
+    {
+      "from": "T_1165",
+      "to": "LINK_1190",
+      "widthM": 24,
+      "kind": "taxiway",
+      "lengthM": 35.355
+    },
+    {
+      "from": "LINK_1190",
+      "to": "RW_1190",
+      "widthM": 24,
+      "kind": "taxiway",
+      "lengthM": 130.0
+    },
+    {
+      "from": "AP_-360",
+      "to": "AP_-285",
+      "widthM": 24,
+      "kind": "apron",
+      "lengthM": 75.0
+    },
+    {
+      "from": "AP_-285",
+      "to": "AP_-182.4",
+      "widthM": 24,
+      "kind": "apron",
+      "lengthM": 102.6
+    },
+    {
+      "from": "AP_-182.4",
+      "to": "AP_-180",
+      "widthM": 24,
+      "kind": "apron",
+      "lengthM": 2.4
+    },
+    {
+      "from": "AP_-180",
+      "to": "AP_-92.4",
+      "widthM": 24,
+      "kind": "apron",
+      "lengthM": 87.6
+    },
+    {
+      "from": "AP_-92.4",
+      "to": "AP_-90",
+      "widthM": 24,
+      "kind": "apron",
+      "lengthM": 2.4
+    },
+    {
+      "from": "AP_-90",
+      "to": "AP_-2.4",
+      "widthM": 24,
+      "kind": "apron",
+      "lengthM": 87.6
+    },
+    {
+      "from": "AP_-2.4",
+      "to": "AP_0",
+      "widthM": 24,
+      "kind": "apron",
+      "lengthM": 2.4
+    },
+    {
+      "from": "AP_0",
+      "to": "AP_87.6",
+      "widthM": 24,
+      "kind": "apron",
+      "lengthM": 87.6
+    },
+    {
+      "from": "AP_87.6",
+      "to": "AP_90",
+      "widthM": 24,
+      "kind": "apron",
+      "lengthM": 2.4
+    },
+    {
+      "from": "AP_90",
+      "to": "AP_177.6",
+      "widthM": 24,
+      "kind": "apron",
+      "lengthM": 87.6
+    },
+    {
+      "from": "AP_177.6",
+      "to": "AP_180",
+      "widthM": 24,
+      "kind": "apron",
+      "lengthM": 2.4
+    },
+    {
+      "from": "AP_180",
+      "to": "AP_285",
+      "widthM": 24,
+      "kind": "apron",
+      "lengthM": 105.0
+    },
+    {
+      "from": "AP_285",
+      "to": "AP_360",
+      "widthM": 24,
+      "kind": "apron",
+      "lengthM": 75.0
+    },
+    {
+      "from": "T_-360",
+      "to": "AP_-360",
+      "widthM": 22,
+      "kind": "apron_link",
+      "lengthM": 69.0
+    },
+    {
+      "from": "T_-180",
+      "to": "AP_-180",
+      "widthM": 22,
+      "kind": "apron_link",
+      "lengthM": 69.0
+    },
+    {
+      "from": "T_0",
+      "to": "AP_0",
+      "widthM": 22,
+      "kind": "apron_link",
+      "lengthM": 69.0
+    },
+    {
+      "from": "T_180",
+      "to": "AP_180",
+      "widthM": 22,
+      "kind": "apron_link",
+      "lengthM": 69.0
+    },
+    {
+      "from": "T_360",
+      "to": "AP_360",
+      "widthM": 22,
+      "kind": "apron_link",
+      "lengthM": 69.0
+    },
+    {
+      "from": "AP_-182.4",
+      "to": "STAND_A1",
+      "widthM": 20,
+      "kind": "stand_lead_in",
+      "lengthM": 108.0
+    },
+    {
+      "from": "AP_-92.4",
+      "to": "STAND_A2",
+      "widthM": 20,
+      "kind": "stand_lead_in",
+      "lengthM": 108.0
+    },
+    {
+      "from": "AP_-2.4",
+      "to": "STAND_A3",
+      "widthM": 20,
+      "kind": "stand_lead_in",
+      "lengthM": 108.0
+    },
+    {
+      "from": "AP_87.6",
+      "to": "STAND_A4",
+      "widthM": 20,
+      "kind": "stand_lead_in",
+      "lengthM": 108.0
+    },
+    {
+      "from": "AP_177.6",
+      "to": "STAND_A5",
+      "widthM": 20,
+      "kind": "stand_lead_in",
+      "lengthM": 108.0
+    },
+    {
+      "from": "AP_-285",
+      "to": "STAND_R1",
+      "widthM": 20,
+      "kind": "stand_lead_in",
+      "lengthM": 101.0
+    },
+    {
+      "from": "AP_285",
+      "to": "STAND_R2",
+      "widthM": 20,
+      "kind": "stand_lead_in",
+      "lengthM": 101.0
+    },
+    {
+      "from": "T_-540",
+      "to": "SERVICE_-540",
+      "widthM": 20,
+      "kind": "taxiway",
+      "lengthM": 128.0
+    },
+    {
+      "from": "SERVICE_-540",
+      "to": "SERVICE_JUNCTION_-580",
+      "widthM": 22,
+      "kind": "taxiway",
+      "lengthM": 40.0
+    },
+    {
+      "from": "SERVICE_JUNCTION_-580",
+      "to": "HANGAR_ENTRY_-580",
+      "widthM": 24,
+      "kind": "taxiway",
+      "lengthM": 50.0
+    },
+    {
+      "from": "HANGAR_ENTRY_-580",
+      "to": "HANGAR_PARK_-580",
+      "widthM": 24,
+      "kind": "taxiway",
+      "lengthM": 34.0
+    },
+    {
+      "from": "SERVICE_-540",
+      "to": "SERVICE_JUNCTION_-500",
+      "widthM": 22,
+      "kind": "taxiway",
+      "lengthM": 40.0
+    },
+    {
+      "from": "SERVICE_JUNCTION_-500",
+      "to": "HANGAR_ENTRY_-500",
+      "widthM": 24,
+      "kind": "taxiway",
+      "lengthM": 52.0
+    },
+    {
+      "from": "HANGAR_ENTRY_-500",
+      "to": "HANGAR_PARK_-500",
+      "widthM": 24,
+      "kind": "taxiway",
+      "lengthM": 30.0
+    },
+    {
+      "from": "T_530",
+      "to": "SERVICE_530",
+      "widthM": 20,
+      "kind": "taxiway",
+      "lengthM": 128.0
+    },
+    {
+      "from": "SERVICE_530",
+      "to": "SERVICE_JUNCTION_488",
+      "widthM": 22,
+      "kind": "taxiway",
+      "lengthM": 42.0
+    },
+    {
+      "from": "SERVICE_JUNCTION_488",
+      "to": "HANGAR_ENTRY_488",
+      "widthM": 24,
+      "kind": "taxiway",
+      "lengthM": 54.0
+    },
+    {
+      "from": "HANGAR_ENTRY_488",
+      "to": "HANGAR_PARK_488",
+      "widthM": 24,
+      "kind": "taxiway",
+      "lengthM": 31.0
+    },
+    {
+      "from": "SERVICE_530",
+      "to": "SERVICE_JUNCTION_570",
+      "widthM": 22,
+      "kind": "taxiway",
+      "lengthM": 40.0
+    },
+    {
+      "from": "SERVICE_JUNCTION_570",
+      "to": "HANGAR_ENTRY_570",
+      "widthM": 24,
+      "kind": "taxiway",
+      "lengthM": 50.0
+    },
+    {
+      "from": "HANGAR_ENTRY_570",
+      "to": "HANGAR_PARK_570",
+      "widthM": 24,
+      "kind": "taxiway",
+      "lengthM": 33.0
+    }
+  ],
+  "directed": false,
+  "notes": "Centreline connectivity only; future aircraft AI must check turning radius, pushback and occupancy."
+}

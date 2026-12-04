@@ -1,0 +1,1 @@
+import {parentPort} from 'node:worker_threads';import fs from 'node:fs';import vm from 'node:vm';globalThis.self={postMessage:(x,t)=>parentPort.postMessage(x,t)};vm.runInThisContext(fs.readFileSync(new URL('../runtime/decoder-worker.js',import.meta.url),'utf8'));parentPort.on('message',data=>self.onmessage({data}));

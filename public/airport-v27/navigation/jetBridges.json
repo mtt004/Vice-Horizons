@@ -1,0 +1,112 @@
+[
+  {
+    "id": "A1",
+    "nodeGroup": "BRIDGE_A1",
+    "pivot": [
+      -180,
+      3.25,
+      -81
+    ],
+    "dock": [
+      -180,
+      3.25,
+      -116
+    ],
+    "restYawDegrees": 0,
+    "dockDirection": [
+      0,
+      0,
+      -1
+    ],
+    "walkableAtRest": true,
+    "dynamicCollision": "derive from moved bridge mesh / deck and rail bounds"
+  },
+  {
+    "id": "A2",
+    "nodeGroup": "BRIDGE_A2",
+    "pivot": [
+      -90,
+      3.25,
+      -81
+    ],
+    "dock": [
+      -90,
+      3.25,
+      -116
+    ],
+    "restYawDegrees": 0,
+    "dockDirection": [
+      0,
+      0,
+      -1
+    ],
+    "walkableAtRest": true,
+    "dynamicCollision": "derive from moved bridge mesh / deck and rail bounds"
+  },
+  {
+    "id": "A3",
+    "nodeGroup": "BRIDGE_A3",
+    "pivot": [
+      0,
+      3.25,
+      -81
+    ],
+    "dock": [
+      0,
+      3.25,
+      -116
+    ],
+    "restYawDegrees": 0,
+    "dockDirection": [
+      0,
+      0,
+      -1
+    ],
+    "walkableAtRest": true,
+    "dynamicCollision": "derive from moved bridge mesh / deck and rail bounds"
+  },
+  {
+    "id": "A4",
+    "nodeGroup": "BRIDGE_A4",
+    "pivot": [
+      90,
+      3.25,
+      -81
+    ],
+    "dock": [
+      90,
+      3.25,
+      -116
+    ],
+    "restYawDegrees": 0,
+    "dockDirection": [
+      0,
+      0,
+      -1
+    ],
+    "walkableAtRest": true,
+    "dynamicCollision": "derive from moved bridge mesh / deck and rail bounds"
+  },
+  {
+    "id": "A5",
+    "nodeGroup": "BRIDGE_A5",
+    "pivot": [
+      180,
+      3.25,
+      -81
+    ],
+    "dock": [
+      180,
+      3.25,
+      -116
+    ],
+    "restYawDegrees": 0,
+    "dockDirection": [
+      0,
+      0,
+      -1
+    ],
+    "walkableAtRest": true,
+    "dynamicCollision": "derive from moved bridge mesh / deck and rail bounds"
+  }
+]

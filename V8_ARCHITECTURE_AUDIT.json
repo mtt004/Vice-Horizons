@@ -1,0 +1,27 @@
+{
+  "totalBuildings": 2898,
+  "residentialBuildings": 2897,
+  "byDistrict": {
+    "bella-vista": 1,
+    "coral-bay": 3,
+    "hillsides": 30,
+    "san-isidro": 32,
+    "west-suburbs": 249,
+    "marina": 48,
+    "north-suburbs": 196,
+    "ciudad-vieja": 455,
+    "el-pinar-town": 18,
+    "downtown": 1411,
+    "valle-verde-town": 36,
+    "eastern-city": 400,
+    "rio-claro-town": 18
+  },
+  "byRoof": {
+    "hip": 1375,
+    "gable": 811,
+    "cross-gable": 519,
+    "terrace": 192
+  },
+  "maxResidentialHeightMeters": 21.14,
+  "residentialFootprintOverlaps": 0
+}

@@ -1,0 +1,13 @@
+{
+  "originXZ": [
+    -1000,
+    -1000
+  ],
+  "stepMetres": 10,
+  "width": 201,
+  "height": 201,
+  "encoding": "little-endian float32, row-major Z then X",
+  "file": "terrain-heightfield.f32",
+  "waterBoundary": "../navigation/roads.json",
+  "limitation": "Analytic V15 ground only. Use road profiles, tunnel and waterfront support queries to override. Not an excavated tunnel collision mesh."
+}

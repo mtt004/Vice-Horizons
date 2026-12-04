@@ -1,0 +1,23 @@
+[
+  {
+    "flight": "PV203",
+    "destination": "LONDON",
+    "gate": "A3",
+    "departureSeconds": 39300,
+    "boardingSeconds": 37800
+  },
+  {
+    "flight": "PV101",
+    "destination": "PALMA",
+    "gate": "A1",
+    "departureSeconds": 38400,
+    "boardingSeconds": 37200
+  },
+  {
+    "flight": "PV309",
+    "destination": "NICE",
+    "gate": "A4",
+    "departureSeconds": 40800,
+    "boardingSeconds": 39600
+  }
+]

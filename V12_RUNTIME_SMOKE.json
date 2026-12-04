@@ -1,0 +1,4 @@
+{"ok":true,"cityHorizonChunks":60,"cityHorizonInstances":19760,"urbanFootpathMeshes":1,"parks":24,"ports":5,"constructionMs":4843.6,"rssMB":284.6}
+(node:13311) [THREE_CJS_DEPRECATED] DeprecationWarning: `require("three")` is deprecated and will be removed.
+Replace `const THREE = require("three")` with `import * as THREE from "three"`.
+(Use `node --trace-deprecation ...` to show where the warning was created)

@@ -1,0 +1,159 @@
+{
+  "lanes": [
+    {
+      "id": "security1",
+      "kind": "security",
+      "x": -4,
+      "entry": 30.5,
+      "exit": 24.0,
+      "mid": 27.25,
+      "wall": 27
+    },
+    {
+      "id": "security2",
+      "kind": "security",
+      "x": 0,
+      "entry": 30.5,
+      "exit": 24.0,
+      "mid": 27.25,
+      "wall": 27
+    },
+    {
+      "id": "security3",
+      "kind": "security",
+      "x": 4,
+      "entry": 30.5,
+      "exit": 24.0,
+      "mid": 27.25,
+      "wall": 27
+    },
+    {
+      "id": "passport1",
+      "kind": "passport",
+      "x": 2.8,
+      "entry": 13.4,
+      "exit": 8.6,
+      "mid": 11.0,
+      "wall": 11
+    },
+    {
+      "id": "passport2",
+      "kind": "passport",
+      "x": 5.2,
+      "entry": 13.4,
+      "exit": 8.6,
+      "mid": 11.0,
+      "wall": 11
+    },
+    {
+      "id": "passport3",
+      "kind": "passport",
+      "x": 7.6,
+      "entry": 13.4,
+      "exit": 8.6,
+      "mid": 11.0,
+      "wall": 11
+    },
+    {
+      "id": "passport4",
+      "kind": "passport",
+      "x": 10,
+      "entry": 13.4,
+      "exit": 8.6,
+      "mid": 11.0,
+      "wall": 11
+    },
+    {
+      "id": "passport5",
+      "kind": "passport",
+      "x": 12.4,
+      "entry": 13.4,
+      "exit": 8.6,
+      "mid": 11.0,
+      "wall": 11
+    },
+    {
+      "id": "passport6",
+      "kind": "passport",
+      "x": 14.8,
+      "entry": 13.4,
+      "exit": 8.6,
+      "mid": 11.0,
+      "wall": 11
+    },
+    {
+      "id": "passport7",
+      "kind": "passport",
+      "x": 17.2,
+      "entry": 13.4,
+      "exit": 8.6,
+      "mid": 11.0,
+      "wall": 11
+    }
+  ],
+  "counters": [
+    {
+      "id": 1,
+      "x": -18.652,
+      "z": 47.15
+    },
+    {
+      "id": 2,
+      "x": -15.2607,
+      "z": 47.15
+    },
+    {
+      "id": 3,
+      "x": -11.8694,
+      "z": 47.15
+    },
+    {
+      "id": 4,
+      "x": -8.478100000000001,
+      "z": 47.15
+    },
+    {
+      "id": 5,
+      "x": -5.0868,
+      "z": 47.15
+    },
+    {
+      "id": 6,
+      "x": -1.6954999999999991,
+      "z": 47.15
+    },
+    {
+      "id": 7,
+      "x": 1.6957999999999984,
+      "z": 47.15
+    },
+    {
+      "id": 8,
+      "x": 5.0870999999999995,
+      "z": 47.15
+    },
+    {
+      "id": 9,
+      "x": 8.4784,
+      "z": 47.15
+    },
+    {
+      "id": 10,
+      "x": 11.869700000000002,
+      "z": 47.15
+    },
+    {
+      "id": 11,
+      "x": 15.261000000000003,
+      "z": 47.15
+    },
+    {
+      "id": 12,
+      "x": 18.652300000000004,
+      "z": 47.15
+    }
+  ],
+  "stateMachine": "idle > entering > sealing > scanning > verified > exiting > idle",
+  "units": "metres",
+  "clearanceSeparate": true
+}

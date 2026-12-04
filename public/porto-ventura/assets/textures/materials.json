@@ -1,0 +1,98 @@
+[
+  {
+    "material": "lime_plaster",
+    "resolution": [
+      512,
+      512
+    ],
+    "mean_roughness": 0.859
+  },
+  {
+    "material": "weathered_stone",
+    "resolution": [
+      512,
+      512
+    ],
+    "mean_roughness": 0.907
+  },
+  {
+    "material": "terracotta_brick",
+    "resolution": [
+      512,
+      512
+    ],
+    "mean_roughness": 0.927
+  },
+  {
+    "material": "painted_wood",
+    "resolution": [
+      512,
+      512
+    ],
+    "mean_roughness": 0.769
+  },
+  {
+    "material": "roof_tiles",
+    "resolution": [
+      512,
+      512
+    ],
+    "mean_roughness": 0.88
+  },
+  {
+    "material": "aged_concrete",
+    "resolution": [
+      512,
+      512
+    ],
+    "mean_roughness": 0.922
+  },
+  {
+    "material": "glass",
+    "resolution": [
+      512,
+      512
+    ],
+    "mean_roughness": 0.219
+  },
+  {
+    "material": "ceramic_floor",
+    "resolution": [
+      512,
+      512
+    ],
+    "mean_roughness": 0.663
+  },
+  {
+    "material": "dark_metal",
+    "resolution": [
+      512,
+      512
+    ],
+    "mean_roughness": 0.679
+  },
+  {
+    "material": "asphalt",
+    "resolution": [
+      512,
+      512
+    ],
+    "mean_roughness": 0.941
+  },
+  {
+    "material": "beach_sand",
+    "resolution": [
+      512,
+      512
+    ],
+    "mean_roughness": 0.97
+  },
+  {
+    "material": "stone_paving",
+    "resolution": [
+      512,
+      512
+    ],
+    "mean_roughness": 0.911
+  }
+]

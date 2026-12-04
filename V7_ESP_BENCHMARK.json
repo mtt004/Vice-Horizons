@@ -1,0 +1,15 @@
+{
+  "scenario": "22m/s, initial 7m/s sideways and 0.7rad/s yaw; 0.75s neutral steering",
+  "ESC_on": {
+    "lateralSpeedMps": -0.213,
+    "yawRateRadS": 0.035,
+    "interventionFrames": 62,
+    "peakSideMps": 6.785
+  },
+  "ESC_off": {
+    "lateralSpeedMps": -0.592,
+    "yawRateRadS": 0.044,
+    "interventionFrames": 0,
+    "peakSideMps": 6.783
+  }
+}

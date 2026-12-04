@@ -1,0 +1,5 @@
+OpenStreetMap contributors ©, ODbL 1.0: https://www.openstreetmap.org/copyright
+Inherited elevation: Open-Meteo / Copernicus GLO-90; see inherited source manifest.
+Architecture and textures: inherited V13 procedural reconstruction and V14 generated road geometry. No external photographic textures were added.
+Original V13 licence provenance is not independently verified. Review all source terms before redistribution.
+V15: NeuronForm-derived OpenStreetMap arc, attribution OpenStreetMap contributors (ODbL); provider terms should be checked before redistribution. Port and SNCF reference facts only; no photographs or proprietary 3D geometry redistributed. Boat meshes and vertex colours inherited from V14; candidate convex hulls and repair geometry generated for V15.

@@ -1,0 +1,219 @@
+{
+  "generatedEdges": 656,
+  "deliberateConnections": 40,
+  "degreeOneEndpoints": 144,
+  "roadSegments": 26879,
+  "unconnectedAtGradeIntersections": 42,
+  "examples": [
+    {
+      "edge": "v10-road-1-33",
+      "other": "urb-waterfront-core-part-6",
+      "x": 146.7,
+      "z": 5182.41,
+      "yDelta": 0.06
+    },
+    {
+      "edge": "v10-road-1-35",
+      "other": "urb-ciudad-south-part-2",
+      "x": -633.68,
+      "z": 4854.84,
+      "yDelta": 0
+    },
+    {
+      "edge": "v10-road-1-36",
+      "other": "urb-ciudad-south-part-2",
+      "x": -629.84,
+      "z": 4853.96,
+      "yDelta": 0.01
+    },
+    {
+      "edge": "v10-road-1-41-part-2",
+      "other": "urb-historic-waterfront",
+      "x": -1042.34,
+      "z": 4771.04,
+      "yDelta": 0.01
+    },
+    {
+      "edge": "v10-road-1-57-part-2",
+      "other": "urb-downtown-ave-w-part-1",
+      "x": -1347.98,
+      "z": 4687.88,
+      "yDelta": 0
+    },
+    {
+      "edge": "v10-road-1-62",
+      "other": "urb-historic-cross-part-5",
+      "x": -1289.73,
+      "z": 4543.85,
+      "yDelta": 0
+    },
+    {
+      "edge": "v10-road-1-66",
+      "other": "v10-road-1-62-part-1",
+      "x": -1388.32,
+      "z": 4570.05,
+      "yDelta": 0
+    },
+    {
+      "edge": "v10-road-2-3-part-1",
+      "other": "urb-ciudad-south-part-2",
+      "x": -1118.38,
+      "z": 4923.7,
+      "yDelta": 0
+    },
+    {
+      "edge": "v10-road-2-10-part-1",
+      "other": "v10-road-1-36-part-2",
+      "x": -801.82,
+      "z": 4737.07,
+      "yDelta": 0.02
+    },
+    {
+      "edge": "v10-road-2-31",
+      "other": "v10-road-1-8",
+      "x": -64.65,
+      "z": 4841.58,
+      "yDelta": 0.02
+    },
+    {
+      "edge": "v10-road-5-3",
+      "other": "art-marina-connector",
+      "x": -4474.65,
+      "z": 4582.97,
+      "yDelta": 0.01
+    },
+    {
+      "edge": "v10-road-5-11",
+      "other": "art-marina-connector",
+      "x": -4459.55,
+      "z": 4508.49,
+      "yDelta": 0.01
+    },
+    {
+      "edge": "v10-road-5-11",
+      "other": "art-marina-connector",
+      "x": -4451.76,
+      "z": 4470.32,
+      "yDelta": 0
+    },
+    {
+      "edge": "v10-road-5-22",
+      "other": "br-isla-coral",
+      "x": -4614.69,
+      "z": 5044.08,
+      "yDelta": 0.52
+    },
+    {
+      "edge": "v10-road-5-32",
+      "other": "v10-road-5-31",
+      "x": -4216.43,
+      "z": 4333.5,
+      "yDelta": 0.01
+    },
+    {
+      "edge": "v10-road-5-42",
+      "other": "v10-road-5-41",
+      "x": -4760.8,
+      "z": 3822.69,
+      "yDelta": 0.03
+    },
+    {
+      "edge": "v10-road-6-0",
+      "other": "hwy-south-west-to-center-part-7",
+      "x": -479.45,
+      "z": 2840.57,
+      "yDelta": 0
+    },
+    {
+      "edge": "v10-road-6-39-part-1",
+      "other": "urb-downtown-ave-w-part-6",
+      "x": -551.52,
+      "z": 3100.97,
+      "yDelta": 0
+    },
+    {
+      "edge": "v10-road-6-44",
+      "other": "urb-city-market-axis-part-2",
+      "x": -1151.1,
+      "z": 2945.42,
+      "yDelta": 0
+    },
+    {
+      "edge": "v10-road-6-50-part-1",
+      "other": "v10-road-6-49-part-1",
+      "x": -633.22,
+      "z": 2284.08,
+      "yDelta": 0
+    },
+    {
+      "edge": "v10-road-6-65",
+      "other": "urb-historic-cross",
+      "x": -539.33,
+      "z": 3106.32,
+      "yDelta": 0
+    },
+    {
+      "edge": "v10-road-6-67",
+      "other": "urb-cross-town-west-part-1",
+      "x": -746.78,
+      "z": 3226.05,
+      "yDelta": 0
+    },
+    {
+      "edge": "v10-road-9-1",
+      "other": "urb-west-market",
+      "x": -3954.67,
+      "z": 3122.59,
+      "yDelta": 0.01
+    },
+    {
+      "edge": "v10-road-9-9",
+      "other": "urb-neighbourhood-nw",
+      "x": -3813.34,
+      "z": 3000.98,
+      "yDelta": 0
+    },
+    {
+      "edge": "v10-road-9-11",
+      "other": "urb-city-market-axis",
+      "x": -3610.89,
+      "z": 3166.97,
+      "yDelta": 0.02
+    },
+    {
+      "edge": "v10-road-9-18",
+      "other": "urb-neighbourhood-nw",
+      "x": -3705.03,
+      "z": 2761.03,
+      "yDelta": 0
+    },
+    {
+      "edge": "v10-road-9-33",
+      "other": "hwy-south-west-to-center-part-1",
+      "x": -3519.63,
+      "z": 2812.38,
+      "yDelta": 0
+    },
+    {
+      "edge": "v10-road-11-3",
+      "other": "urb-neighbourhood-east",
+      "x": 3.87,
+      "z": 1625.27,
+      "yDelta": 0
+    },
+    {
+      "edge": "v10-road-11-29",
+      "other": "v10-road-11-14",
+      "x": -286.55,
+      "z": 1114.56,
+      "yDelta": 0.01
+    },
+    {
+      "edge": "v10-road-12-62-part-1",
+      "other": "urb-neighbourhood-port-part-2",
+      "x": 3375.37,
+      "z": 2296.35,
+      "yDelta": 0
+    }
+  ]
+}

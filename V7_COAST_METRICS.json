@@ -1,0 +1,18 @@
+{
+  "mainland_v6_iou": 0.87935,
+  "mainland_v7_trace_iou": 0.99284,
+  "vertex_counts": {
+    "MAIN_ISLAND_POLYGON": 1116,
+    "ISLA_CORAL_POLYGON": 65,
+    "ISLA_PALMERA_POLYGON": 84,
+    "ISLA_DEL_FARO_POLYGON": 57
+  },
+  "reference_image": "public/assets/aistudio/image_4c128539.png",
+  "registration_grid": {
+    "left": 46,
+    "top": 28,
+    "right": 1241,
+    "bottom": 1219
+  },
+  "notes": "V7 trace IoU uses the same segmentation target used to derive its polygon; not independent human-labelled validation."
+}

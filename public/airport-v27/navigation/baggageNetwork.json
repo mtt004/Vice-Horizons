@@ -1,0 +1,251 @@
+{
+  "schemaVersion": 2,
+  "units": "metres",
+  "stand": "A3",
+  "outbound": {
+    "id": "OUT_A3",
+    "speedMps": 2.2,
+    "points": [
+      [
+        2.05,
+        0.91,
+        44.8
+      ],
+      [
+        0.6,
+        0.63,
+        44
+      ],
+      [
+        0.6,
+        0.63,
+        43
+      ],
+      [
+        0.6,
+        -4.58,
+        32
+      ],
+      [
+        0.6,
+        -4.58,
+        -132
+      ],
+      [
+        25,
+        -4.58,
+        -132
+      ],
+      [
+        25,
+        0.68,
+        -145
+      ]
+    ],
+    "stages": [
+      "Check-in",
+      "Descent",
+      "Main conveyor",
+      "Sort A3",
+      "Loading interface"
+    ],
+    "endpoint": "A3_LOAD"
+  },
+  "inbound": {
+    "id": "IN_A3",
+    "speedMps": 2.2,
+    "points": [
+      [
+        29,
+        0.68,
+        -145
+      ],
+      [
+        29,
+        -3.1,
+        -129.5
+      ],
+      [
+        -2.4,
+        -3.1,
+        -129.5
+      ],
+      [
+        -2.4,
+        -4.58,
+        -118
+      ],
+      [
+        -2.4,
+        -4.58,
+        46
+      ],
+      [
+        -101,
+        -4.58,
+        46
+      ],
+      [
+        -101,
+        -4.58,
+        36
+      ],
+      [
+        -101,
+        0.87,
+        47
+      ],
+      [
+        -101,
+        0.87,
+        51
+      ]
+    ],
+    "stages": [
+      "A3 unloading interface",
+      "Descent",
+      "Return conveyor",
+      "Reclaim sorting",
+      "Ascent",
+      "Carousel 1"
+    ],
+    "endpoint": "BELT_1"
+  },
+  "interfaces": [
+    {
+      "id": "A3_LOAD",
+      "stand": "A3",
+      "position": [
+        25,
+        0.68,
+        -145
+      ],
+      "event": "bagReadyForAircraft"
+    },
+    {
+      "id": "A3_UNLOAD",
+      "stand": "A3",
+      "position": [
+        29,
+        0.68,
+        -145
+      ],
+      "event": "bagFromAircraft"
+    }
+  ],
+  "carousel": {
+    "id": "BELT_1",
+    "center": [
+      -101,
+      0.87,
+      47
+    ],
+    "radius": [
+      6.5,
+      4
+    ],
+    "speedRadiansPerSecond": 0.24
+  },
+  "maintenanceEntrance": [
+    240,
+    0.12,
+    103
+  ],
+  "undergroundFloor": -5.4,
+  "note": "A3 demonstrator; other stand connections are not constructed. Grade-separated crossing at apron sorting junction. No aircraft model.",
+  "transfer": {
+    "stand": "A3",
+    "outboundCartPath": [
+      [
+        25,
+        0.68,
+        -148
+      ],
+      [
+        8,
+        0.68,
+        -148
+      ]
+    ],
+    "inboundCartPath": [
+      [
+        8,
+        0.68,
+        -148
+      ],
+      [
+        8,
+        0.68,
+        -150
+      ],
+      [
+        29,
+        0.68,
+        -150
+      ],
+      [
+        29,
+        0.68,
+        -148
+      ]
+    ],
+    "loaderLower": [
+      6.7,
+      0.68,
+      -148
+    ],
+    "outboundHandoff": [
+      [
+        25,
+        0.68,
+        -145
+      ],
+      [
+        25,
+        0.68,
+        -148
+      ]
+    ],
+    "inboundHandoff": [
+      [
+        29,
+        0.68,
+        -148
+      ],
+      [
+        29,
+        0.68,
+        -145
+      ]
+    ],
+    "testDock": {
+      "id": "A3_TEST_RACK",
+      "door": [
+        2.8,
+        2.1,
+        -148
+      ],
+      "hold": [
+        0.8,
+        2.1,
+        -148
+      ],
+      "fixtureOnly": true
+    },
+    "loader": {
+      "minLengthM": 2,
+      "maxLengthM": 8,
+      "maxHeightM": 3.8,
+      "beltSpeedMps": 1.15,
+      "cartSpeedMps": 2.5
+    },
+    "contract": {
+      "register": "airport.cargo.attach({id,stand,door,hold,parked,doorOpen})",
+      "update": "airport.cargo.update(id,{door,hold,parked,doorOpen})",
+      "detach": "airport.cargo.detach(id) \u2014 permits departure with loaded baggage, retaining manifest for later reattachment",
+      "loadedBags": "airport.cargo.manifest()",
+      "unload": "airport.cargo.unload(bagId)",
+      "note": "door and hold are aircraft-provided world coordinates. Bag remains one entity, ownership changes only at the hold endpoint."
+    }
+  }
+}

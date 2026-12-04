@@ -1,0 +1,14 @@
+{
+  "ok": true,
+  "roadEdgeCount": 42,
+  "maxHighwayGrade": 0.09200000000000197,
+  "maxMountainGrade": 0.14000000000000257,
+  "monteHorizonPeakMeters": 1883.7757265747402,
+  "spawnElevationMeters": 16.70498261932979,
+  "spawnOnRoad": true,
+  "disconnectedEndpoints": 0,
+  "buildingRoadViolations": 0,
+  "treeRoadViolations": 0,
+  "chunksChecked": 400,
+  "warnings": []
+}
